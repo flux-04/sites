@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athlos | Elevating Athletes, Empowering Futures</title>
+<link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0033A0',
+                        secondary: '#FFD100',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Hero Section -->
+    <section class="relative bg-primary text-white py-20 md:py-32">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">Redefining Youth Sports Development</h1>
+                    <p class="text-xl mb-8">Evidence-based strategies to transform athlete ecosystems worldwide</p>
+                    <a href="#contact" class="bg-secondary hover:bg-yellow-300 text-primary font-semibold py-3 px-8 rounded-lg transition duration-300 inline-flex items-center">
+                        Partner With Us
+                        <i data-feather="arrow-right" class="ml-2"></i>
+                    </a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/sport/1200x630/42" alt="Young athletes training with coach" class="rounded-lg shadow-2xl">
+</div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-gray-50 to-transparent"></div>
+    </section>
+
+    <!-- Value Propositions -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Strategic Approach</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Combining cutting-edge research with practical implementation for measurable impact</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="bar-chart-2" class="text-primary w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Data-Driven Strategies</h3>
+                    <p class="text-gray-600">Leveraging analytics and research to create evidence-based development frameworks that deliver results.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="users" class="text-primary w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Holistic Athlete Development</h3>
+                    <p class="text-gray-600">Addressing physical, mental, and social aspects to create well-rounded, resilient athletes.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="globe" class="text-primary w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Global Federation Expertise</h3>
+                    <p class="text-gray-600">Proven track record working with international sports organizations to implement sustainable systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Case Study -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-secondary text-primary text-sm font-semibold px-3 py-1 rounded-full mr-3">Featured</span>
+                        <span class="text-sm text-gray-500">World Athletics Partnership</span>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Redesigning the Young Athlete Development Ecosystem</h2>
+                    <p class="text-lg text-gray-600 mb-6">A 4-year strategic partnership to address critical challenges in youth athlete retention and development.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2">Challenge</h4>
+                            <p class="text-gray-600">50% dropout rate among young elite athletes (15-18) due to burnout, injury, and lack of support systems.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2">Solution</h4>
+                            <p class="text-gray-600">Comprehensive strategy combining digital engagement platforms, coach certification, and athlete safeguarding.</p>
+                        </div>
+                    </div>
+                    <a href="/case-studies" class="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition duration-300">
+                        View Case Study
+                        <i data-feather="arrow-right" class="ml-2"></i>
+                    </a>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <img src="http://static.photos/workspace/1024x576/23" alt="Sports strategy consultant in office" class="rounded-lg shadow-lg w-full">
+<div class="absolute -bottom-6 -right-6 bg-primary text-white p-6 rounded-lg shadow-lg">
+                        <div class="text-4xl font-bold mb-1">15%</div>
+                        <div class="text-sm">Expected reduction in dropout rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h3 class="text-center text-gray-500 text-sm font-semibold mb-8">TRUSTED BY LEADING SPORTS ORGANIZATIONS</h3>
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-16">
+                <div class="flex items-center justify-center w-32 h-16">
+                    <img src="https://www.worldathletics.org/themes/custom/iaaf/images/logo.svg" alt="World Athletics" class="h-12 opacity-70 hover:opacity-100 transition duration-300">
+                </div>
+                <div class="flex items-center justify-center w-32 h-16">
+                    <div class="bg-gray-200 w-full h-full flex items-center justify-center rounded">Federation 1</div>
+                </div>
+                <div class="flex items-center justify-center w-32 h-16">
+                    <div class="bg-gray-200 w-full h-full flex items-center justify-center rounded">Federation 2</div>
+                </div>
+                <div class="flex items-center justify-center w-32 h-16">
+                    <div class="bg-gray-200 w-full h-full flex items-center justify-center rounded">Federation 3</div>
+                </div>
+                <div class="flex items-center justify-center w-32 h-16">
+                    <div class="bg-gray-200 w-full h-full flex items-center justify-center rounded">Federation 4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Team Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Expert Team</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">World-class strategists with decades of combined experience in athlete development</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300 text-center">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-primary">
+                        <img src="http://static.photos/office/640x360/101" alt="Lead Sports Strategist" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900">Dr. Sarah Johnson</h3>
+                    <p class="text-primary font-medium mb-2">Lead Sports Strategist</p>
+                    <p class="text-gray-600">PhD in Sports Psychology with 15 years developing elite athletes</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300 text-center">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-primary">
+                        <img src="http://static.photos/office/640x360/102" alt="Performance Analytics Director" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900">Michael Chen</h3>
+                    <p class="text-primary font-medium mb-2">Performance Analytics Director</p>
+                    <p class="text-gray-600">Data scientist specializing in athlete performance metrics</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300 text-center">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-primary">
+                        <img src="http://static.photos/office/640x360/103" alt="Global Development Lead" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900">Elena Rodriguez</h3>
+                    <p class="text-primary font-medium mb-2">Global Development Lead</p>
+                    <p class="text-gray-600">Former Olympic coach with international federation experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary text-white">
+<div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Transform Your Athlete Development System?</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">Our team of sports scientists and strategists is ready to help you build a sustainable future for your athletes.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="/contact" class="bg-secondary hover:bg-yellow-300 text-primary font-semibold py-3 px-8 rounded-lg transition duration-300 inline-flex items-center justify-center">
+                    Get Started
+                    <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+                <a href="/services" class="bg-transparent hover:bg-white hover:bg-opacity-10 border border-white font-semibold py-3 px-8 rounded-lg transition duration-300 inline-flex items-center justify-center">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
